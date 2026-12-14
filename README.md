@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <img src="./cat-hello.svg" alt="Cute animated cat saying Hi" width="420" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/kanishka-arora-0209ba32a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://leetcode.com/u/Kanishka_Arora/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode profile" /></a>
 </p>
