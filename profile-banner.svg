@@ -1,32 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title">
-  <title id="title">Midnight aurora wallpaper for Kanishka Arora</title>
+  <title id="title">Starry night sky for Kanishka Arora</title>
   <defs>
     <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#090D1A" />
-      <stop offset="52%" stop-color="#17142A" />
-      <stop offset="100%" stop-color="#0D1D28" />
+      <stop offset="0%" stop-color="#080B1B" />
+      <stop offset="55%" stop-color="#11152B" />
+      <stop offset="100%" stop-color="#101D2A" />
     </linearGradient>
-    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#F3A8D0" stop-opacity="0" />
-      <stop offset="50%" stop-color="#D7B5FF" stop-opacity="0.75" />
-      <stop offset="100%" stop-color="#BDF4D0" stop-opacity="0" />
-    </linearGradient>
-    <radialGradient id="pink-haze">
-      <stop offset="0%" stop-color="#F38BC2" stop-opacity="0.48" />
-      <stop offset="100%" stop-color="#F38BC2" stop-opacity="0" />
+    <radialGradient id="rose-nebula">
+      <stop offset="0%" stop-color="#F6A9D0" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#F6A9D0" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="mint-haze">
-      <stop offset="0%" stop-color="#8DE8C1" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#8DE8C1" stop-opacity="0" />
+    <radialGradient id="mint-nebula">
+      <stop offset="0%" stop-color="#BDF4D0" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#BDF4D0" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#F6BDD8" />
       <stop offset="100%" stop-color="#C9F7B8" />
     </linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#B8C2D8" stroke-opacity="0.08" stroke-width="1" />
-    </pattern>
-    <filter id="blur" x="-40%" y="-50%" width="180%" height="200%">
+    <filter id="haze" x="-40%" y="-50%" width="180%" height="200%">
       <feGaussianBlur stdDeviation="34" />
     </filter>
     <filter id="name-glow" x="-30%" y="-80%" width="160%" height="260%">
@@ -40,19 +32,47 @@
     </filter>
   </defs>
   <rect width="1000" height="250" rx="18" fill="url(#night)" />
-  <rect width="1000" height="250" rx="18" fill="url(#grid)" />
-  <ellipse cx="190" cy="95" rx="245" ry="135" fill="url(#pink-haze)" filter="url(#blur)" />
-  <ellipse cx="830" cy="168" rx="260" ry="145" fill="url(#mint-haze)" filter="url(#blur)" />
-  <path d="M-40 193C142 62 258 72 420 146S720 222 1040 62" fill="none" stroke="url(#aurora)" stroke-width="2" />
-  <path d="M-35 219C164 101 300 110 456 170S746 238 1030 105" fill="none" stroke="url(#aurora)" stroke-opacity="0.48" stroke-width="1" />
-  <g fill="#F7EAF4">
-    <circle cx="112" cy="54" r="1.5" opacity="0.78" />
-    <circle cx="252" cy="194" r="1" opacity="0.52" />
-    <circle cx="367" cy="58" r="1.2" opacity="0.55" />
-    <circle cx="637" cy="48" r="1.3" opacity="0.7" />
-    <circle cx="758" cy="203" r="1.4" opacity="0.65" />
-    <circle cx="901" cy="69" r="1" opacity="0.55" />
-    <circle cx="948" cy="170" r="1.2" opacity="0.7" />
+  <ellipse cx="190" cy="92" rx="260" ry="150" fill="url(#rose-nebula)" filter="url(#haze)" />
+  <ellipse cx="830" cy="170" rx="270" ry="150" fill="url(#mint-nebula)" filter="url(#haze)" />
+  <ellipse cx="520" cy="-20" rx="260" ry="105" fill="url(#rose-nebula)" filter="url(#haze)" opacity="0.42" />
+  <g fill="#FFF7FC">
+    <circle cx="52" cy="40" r="1.3" opacity="0.78" />
+    <circle cx="92" cy="174" r="1" opacity="0.55" />
+    <circle cx="138" cy="91" r="1.7" opacity="0.9" />
+    <circle cx="182" cy="207" r="1.1" opacity="0.65" />
+    <circle cx="226" cy="48" r="1" opacity="0.7" />
+    <circle cx="272" cy="141" r="1.5" opacity="0.8" />
+    <circle cx="315" cy="78" r="0.9" opacity="0.55" />
+    <circle cx="352" cy="202" r="1.4" opacity="0.7" />
+    <circle cx="397" cy="39" r="1.2" opacity="0.65" />
+    <circle cx="434" cy="184" r="0.9" opacity="0.58" />
+    <circle cx="477" cy="63" r="1.1" opacity="0.78" />
+    <circle cx="526" cy="211" r="1.4" opacity="0.7" />
+    <circle cx="571" cy="37" r="0.9" opacity="0.65" />
+    <circle cx="614" cy="171" r="1.2" opacity="0.8" />
+    <circle cx="659" cy="82" r="1.5" opacity="0.67" />
+    <circle cx="702" cy="218" r="1" opacity="0.6" />
+    <circle cx="748" cy="44" r="1.3" opacity="0.82" />
+    <circle cx="793" cy="125" r="0.9" opacity="0.6" />
+    <circle cx="842" cy="205" r="1.5" opacity="0.77" />
+    <circle cx="884" cy="69" r="1" opacity="0.8" />
+    <circle cx="931" cy="156" r="1.3" opacity="0.64" />
+    <circle cx="972" cy="35" r="1.1" opacity="0.72" />
+  </g>
+  <g fill="none" stroke="#EBD7F1" stroke-opacity="0.28" stroke-width="1">
+    <path d="M88 64L138 91L182 70L226 48" />
+    <path d="M748 44L793 75L842 55L884 69L931 43" />
+    <path d="M793 125L842 145L884 121L931 156" />
+  </g>
+  <g fill="#F6BDD8">
+    <circle cx="138" cy="91" r="2.3" />
+    <circle cx="748" cy="44" r="2" />
+    <circle cx="884" cy="69" r="2.1" />
+  </g>
+  <g stroke="#DFFFE8" stroke-width="1.2" stroke-linecap="round" opacity="0.72">
+    <path d="M321 32V42M316 37H326" />
+    <path d="M678 184V194M673 189H683" />
+    <path d="M956 94V104M951 99H961" />
   </g>
   <text x="500" y="130" text-anchor="middle" fill="#FFF7FC" font-family="'Fira Code', 'Segoe UI', sans-serif" font-size="50" font-weight="600" letter-spacing="-1" filter="url(#name-glow)">Kanishka Arora</text>
   <rect x="464" y="158" width="72" height="3" rx="1.5" fill="url(#accent)" />
