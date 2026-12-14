@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="90" viewBox="0 0 640 90" role="img" aria-labelledby="title">
+  <title id="title">Coffee and coding; learning and growing</title>
+  <defs>
+    <filter id="mint-glow" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feFlood flood-color="#C9F7B8" flood-opacity="0.9" result="glow-color" />
+      <feComposite in="glow-color" in2="blur" operator="in" result="soft-glow" />
+      <feMerge>
+        <feMergeNode in="soft-glow" />
+        <feMergeNode in="soft-glow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="coffee-reveal" clipPathUnits="userSpaceOnUse">
+      <rect x="188" y="16" width="0" height="58">
+        <animate attributeName="width" values="0;0;245;245;0;0" keyTimes="0;0.08;0.34;0.46;0.5;1" dur="8s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="learning-reveal" clipPathUnits="userSpaceOnUse">
+      <rect x="166" y="16" width="0" height="58">
+        <animate attributeName="width" values="0;0;290;290;0;0" keyTimes="0;0.5;0.58;0.82;0.92;1" dur="8s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+  <g fill="#F6BDD8" font-family="'Fira Code', 'Courier New', monospace" font-size="25" font-weight="600" text-anchor="middle" filter="url(#mint-glow)">
+    <text x="310" y="55" clip-path="url(#coffee-reveal)">coffee and coding</text>
+    <text x="310" y="55" clip-path="url(#learning-reveal)">learning and growing</text>
+  </g>
+</svg>
