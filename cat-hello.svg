@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="180" viewBox="0 0 560 180" role="img" aria-labelledby="title">
+  <title id="title">A cute animated cat says Hi</title>
+  <defs>
+    <linearGradient id="bubble" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE3F0" />
+      <stop offset="100%" stop-color="#F6BDD8" />
+    </linearGradient>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feFlood flood-color="#C9F7B8" flood-opacity="0.6" result="mint" />
+      <feComposite in="mint" in2="blur" operator="in" result="glow" />
+      <feMerge><feMergeNode in="glow" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="558" height="178" rx="20" fill="#0D1117" stroke="#26313B" />
+  <g fill="#F6BDD8">
+    <circle cx="35" cy="36" r="1.5" opacity="0.8" /><circle cx="219" cy="143" r="1.2" opacity="0.7" />
+    <circle cx="523" cy="42" r="1.4" opacity="0.8" /><circle cx="534" cy="143" r="1" opacity="0.6" />
+  </g>
+  <g transform="translate(0 0)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.4s" repeatCount="indefinite" />
+    <path d="M132 137C92 170 62 143 78 116C88 99 109 105 105 120" fill="none" stroke="#FFF5F5" stroke-width="12" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="0 130 140;12 130 140;0 130 140;-12 130 140;0 130 140" dur="2s" repeatCount="indefinite" />
+    </path>
+    <ellipse cx="132" cy="143" rx="43" ry="29" fill="#FFF5F5" stroke="#D9C7D8" stroke-width="2" />
+    <path d="M82 108L78 61L116 82Q133 75 151 82L188 60L184 109C184 137 162 153 133 153C103 153 82 137 82 108Z" fill="#FFF8F6" stroke="#D9C7D8" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M87 72L84 67L111 85Q101 88 93 96Z" fill="#F6BDD8" />
+    <path d="M158 85L184 66L181 94Q172 87 158 85Z" fill="#F6BDD8" />
+    <ellipse cx="112" cy="111" rx="3.5" ry="4.2" fill="#28213A">
+      <animate attributeName="ry" values="4.2;4.2;0.5;4.2;4.2" keyTimes="0;0.82;0.86;0.9;1" dur="4.2s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="153" cy="111" rx="3.5" ry="4.2" fill="#28213A">
+      <animate attributeName="ry" values="4.2;4.2;0.5;4.2;4.2" keyTimes="0;0.82;0.86;0.9;1" dur="4.2s" begin="0.18s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="98" cy="124" rx="7" ry="3.5" fill="#F6BDD8" opacity="0.65" />
+    <ellipse cx="168" cy="124" rx="7" ry="3.5" fill="#F6BDD8" opacity="0.65" />
+    <path d="M128 119Q133 115 138 119Q133 126 128 119Z" fill="#E88EB6" />
+    <path d="M133 125Q129 132 124 128M133 125Q137 132 142 128" fill="none" stroke="#73556B" stroke-width="2" stroke-linecap="round" />
+    <g fill="none" stroke="#B99CAF" stroke-width="1.5" stroke-linecap="round">
+      <path d="M96 120L70 114M96 127L68 129M170 120L196 114M170 127L198 129" />
+    </g>
+  </g>
+  <g filter="url(#soft-glow)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="2s" repeatCount="indefinite" />
+    <path d="M252 40Q252 27 267 27H489Q504 27 504 42V83Q504 98 489 98H373L350 117L352 98H267Q252 98 252 83Z" fill="url(#bubble)" stroke="#C9F7B8" stroke-width="2" stroke-linejoin="round" />
+    <text x="379" y="72" text-anchor="middle" fill="#473449" font-family="'Fira Code', 'Segoe UI', sans-serif" font-size="31" font-weight="700">Hi!</text>
+    <path d="M382 79Q389 82 396 79" fill="none" stroke="#A04E7A" stroke-width="2" stroke-linecap="round">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.4s" repeatCount="indefinite" />
+    </path>
+  </g>
+  <path d="M227 67V77M222 72H232" stroke="#C9F7B8" stroke-width="1.5" stroke-linecap="round" opacity="0.85" />
+  <path d="M521 116V124M517 120H525" stroke="#F6BDD8" stroke-width="1.5" stroke-linecap="round" opacity="0.85" />
+</svg>
