@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1200&color=475569&center=true&vCenter=true&width=460&lines=Computer+Science+student;Exploring+DSA+and+software+design;Building+useful+things%2C+one+step+at+a+time" alt="Computer Science student, exploring DSA and software design" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4D9A&center=true&vCenter=true&width=460&lines=Computer+Science+student;coffee+and+coding;Building+useful+things%2C+one+step+at+a+time" alt="Computer Science student, coffee and coding, building useful things one step at a time" />
 </p>
 
 <p align="center">
