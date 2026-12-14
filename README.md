@@ -16,6 +16,22 @@
 I'm a third-year CSE student who likes turning half-formed ideas into things people can actually click. Usually powered by coffee and one browser tab too many.
 
 
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kanishka1179&theme=github_dark" alt="GitHub profile statistics" width="340" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kanishka1179&theme=github_dark" alt="Languages by commit activity" width="340" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kanishka1179&theme=github_dark" alt="GitHub contribution activity over time" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kanishka1179&theme=github_dark&utcOffset=5.5" alt="GitHub commit activity by hour in India Standard Time" width="340" />
+</p>
+
+<p align="center"><sub>Live cards are generated from public GitHub activity and may take a little while to refresh.</sub></p>
 ## Tech I work with
 
 <p>
