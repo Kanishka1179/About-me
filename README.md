@@ -15,7 +15,6 @@
 
 I'm a third-year CSE student who likes turning half-formed ideas into things people can actually click. Usually powered by coffee and one browser tab too many.
 
-**Currently learning:** Java · Databases · System Design 
 
 ## Tech I work with
 
