@@ -11,7 +11,7 @@
   <a href="https://leetcode.com/u/Kanishka_Arora/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode profile" /></a>
 </p>
 
-## About
+## About Me🌷
 
 I'm a third-year CSE student who likes turning half-formed ideas into things people can actually click. Usually powered by coffee and one browser tab too many.
 
