@@ -19,7 +19,7 @@ I'm a third-year CSE student who likes turning half-formed ideas into things peo
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kanishka1179&theme=github_dark" alt="GitHub profile statistics" width="340" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Kanishka1179&include_all_commits=true&show_icons=true&hide=issues,stars,contribs&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=F6BDD8&text_color=C9D1D9&icon_color=C9F7B8" alt="All-time commits and pull requests" width="340" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kanishka1179&theme=github_dark" alt="Languages by commit activity" width="340" />
 </p>
 
