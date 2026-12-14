@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4D9A&center=true&vCenter=true&width=460&lines=Computer+Science+student;coffee+and+coding;Building+useful+things%2C+one+step+at+a+time" alt="Computer Science student, coffee and coding, building useful things one step at a time" />
+  <img src="./typing-tagline.svg" alt="Animated text: coffee and coding; learning and growing, in light pink with a soft light-green glow" width="640" />
 </p>
 
 <p align="center">
