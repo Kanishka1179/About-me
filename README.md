@@ -13,9 +13,9 @@
 
 ## About
 
-I'm a third-year CSE student who likes turning half-formed ideas into things people can actually click. I enjoy the whole loop: building a feature, fussing over the small details, and figuring out what made it work. Usually powered by coffee and one browser tab too many.
+I'm a third-year CSE student who likes turning half-formed ideas into things people can actually click. Usually powered by coffee and one browser tab too many.
 
-**Currently exploring:** Java · Databases · System Design · Computer Networks
+**Currently learning:** Java · Databases · System Design 
 
 ## Tech I work with
 
