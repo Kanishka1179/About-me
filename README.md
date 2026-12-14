@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:64748b&height=180&section=header&text=Kanishka%20Arora&fontSize=42&fontColor=f8fafc&animation=fadeIn" alt="Kanishka Arora" width="100%" />
+  <img src="./profile-banner.svg" alt="Kanishka Arora beneath a starry sky" width="100%" />
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@
 
 ## About
 
-I'm a third-year Computer Science student interested in algorithms, thoughtful software, and how systems work. I enjoy learning by building and improving projects as I go.
+I'm a third-year CSE student who likes turning half-formed ideas into things people can actually click. I enjoy the whole loop: building a feature, fussing over the small details, and figuring out what made it work. Usually powered by coffee and one browser tab too many.
 
-**Currently exploring:** Java · Data Structures & Algorithms · DBMS · System Design · Computer Networks
+**Currently exploring:** Java · Databases · System Design · Computer Networks
 
 ## Tech I work with
 
